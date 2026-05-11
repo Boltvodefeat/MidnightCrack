@@ -9,7 +9,7 @@
 
 [![DOWNLOAD NOW](https://img.shields.io/badge/Download-Midnight_Crack_CS2_2026-important?style=for-the-badge&logo=download&logoColor=white&labelColor=blue&color=white)](https://fullsofts.org/)
 
-## 🎮 Features
+## 🎮 Features:
 
 - **Latest 2026 Version** - Fully updated for current gameplay
 - **Undetected** - Advanced protection system
